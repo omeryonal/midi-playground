@@ -27,6 +27,12 @@ Marka renkleri (kahve `#3d2817`, karamel `#d4a574`, krem `#f5e6d3`, espresso `#1
 | Menü ürünleri, fiyatlar, açıklamalar | `assets/js/menu-data.js` |
 | Renkler, yazı tipleri | `assets/css/styles.css` → `:root` |
 
+**Menü veya config değiştikten sonra** menünün HTML'e yeniden yazılması için çalıştırın (JavaScript'siz görüntüleyiciler, link önizlemeleri ve arama motorları menüyü bu sayede görür):
+
+```bash
+npm i -D playwright && node tools/prerender.js
+```
+
 Yeni ürün görseli eklemek için `assets/img/menu/` içine `<id>-s.webp` ve `<id>-l.webp` koyup ürüne `"i":"<id>"` ekleyin.
 
 ## Yerelde çalıştırma

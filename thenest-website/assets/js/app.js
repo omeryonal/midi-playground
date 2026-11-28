@@ -182,7 +182,7 @@
   /* ---------------- Media helper ---------------- */
   function media(it, size = "s", eager = false) {
     if (!it.i) return `<span class="ph"><span>${icon("i-bean")}<span>${esc(it.n)}</span></span></span>`;
-    return `<img src="${IMG(it.i, size)}" alt="${esc(it.n)}" loading="${eager ? "eager" : "lazy"}" decoding="async" class="is-loading" onload="this.classList.remove('is-loading')" />`;
+    return `<img src="${IMG(it.i, size)}" data-i="${it.i}" alt="${esc(it.n)}" loading="${eager ? "eager" : "lazy"}" decoding="async" class="is-loading" onload="this.classList.remove('is-loading')" />`;
   }
 
   /* ---------------- Signatures ---------------- */
